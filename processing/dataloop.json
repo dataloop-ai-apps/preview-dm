@@ -61,7 +61,7 @@
                 "runtime": {
                     "podType": "regular-m",
                     "concurrency": 5,
-                    "runnerImage": "hub.dataloop.ai/dtlpy-runner-images/cpu:python3.14_full",
+                    "runnerImage": "hub.dataloop.ai/customerhub/piper/agent/runner/cpu/base:python3.13_minimal_bci",
                     "autoscaler": {
                         "type": "rabbitmq",
                         "minReplicas": 1,
